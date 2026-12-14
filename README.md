@@ -1,18 +1,112 @@
-# 💫 About Me:
-I'm currently working on a project for student and alumni  where then can connect to each other and can collaborate on a project.<br>I’m currently learning Full Stack Development by building projects and improving my skills in frontend and backend development.<br>Ask me about frontend.<br>hobbies: chess
+<!-- HERO SECTION -->
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:172554,100:1D4ED8&amp;height=220&amp;section=header&amp;text=Dev%20Mahida&amp;fontSize=58&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=fadeIn&amp;desc=Frontend%20Developer%20%7C%20Computer%20Engineer&amp;descAlignY=59&amp;descSize=18" alt="Dev Mahida" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dev_mahdia_12) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dev-mahida) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:devmahidara05@gmail.com) 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+with+React.js;Creating+responsive+web+experiences;Learning+backend+development)](https://git.io/typing-svg)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=DevMahida&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=DevMahida&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DevMahida&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF)](https://devmahida-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/dev-mahida/)
+[![Email](https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:devmahidara05@gmail.com)
+[![HackerRank](https://img.shields.io/badge/HACKERRANK-0D1117?style=for-the-badge&logo=hackerrank&logoColor=58A6FF)](https://www.hackerrank.com/profile/devmahida340)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=DevMahida&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 01. About Me
+
+<img align="right" width="130" src="https://github.com/DevMahida.png" alt="Dev Mahida" />
+
+I'm a final-year Computer Engineering student and frontend developer based in Surat, India. I enjoy turning ideas into responsive, functional web applications.
+
+- **Education:** B.E. Computer Engineering, CKPCET (GTU)
+- **Focus:** React.js, responsive UI, Redux and REST APIs
+- **Currently learning:** Node.js, Express.js and MongoDB
+- **Open to:** On-site frontend internships and entry-level roles
+- **Outside coding:** Chess ♟️
+
+<br clear="both"/>
+
+## 02. Experience
+
+**Frontend Developer Intern · Synthron AI Technologies**  
+`June 2026 – September 2026` · Surat, India
+
+- Developed user-facing UI for a desktop browser built using Electron and Next.js.
+- Designed 3 levels and 4 traps for an Unreal Engine game during the final two weeks.
+
+## 03. Tech Stack
+
+<div align="center">
+
+| Frontend Development | State & UI |
+| :---: | :---: |
+| ![Frontend](https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=dark) | ![UI](https://skillicons.dev/icons?i=redux,bootstrap,tailwind,materialui&theme=dark) |
+| HTML · CSS · JavaScript · React · Next.js | Redux · Bootstrap · Tailwind · Material UI |
+
+| Currently Learning | Languages & Tools |
+| :---: | :---: |
+| ![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark) | ![Tools](https://skillicons.dev/icons?i=c,cpp,git,github,postman,vscode&theme=dark) |
+| Node.js · Express.js · MongoDB | C · C++ · Git · GitHub · Postman · VS Code |
+
+</div>
+
+**Additional concepts:** REST API integration · OOP · Responsive design · Client-side routing
+
+---
+
+## 04. Featured Projects
+
+### 🔗 PeerInSync
+Student-alumni networking platform for connecting, collaborating and participating in events.
+
+`React.js` `Material UI` `React Router`
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-1D4ED8?style=flat-square&logo=github&logoColor=white)](https://github.com/DevMahida/PeerInSync-Frontend)
+
+### 🩺 Clinova
+Clinic appointment management system with patient and doctor dashboards, appointment booking and slot management.
+
+`React.js` `Redux Toolkit` `Axios` `JSON Server (mock API)`
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-1D4ED8?style=flat-square&logo=github&logoColor=white)](https://github.com/DevMahida/React-Projects/tree/main/Clinova)
+
+### 💻 Personal Portfolio
+My responsive portfolio, showcasing my development projects, skills and background.
+
+`HTML` `CSS` `Bootstrap` `JavaScript`
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-1D4ED8?style=flat-square&logo=github&logoColor=white)](https://github.com/DevMahida/Portfolio)
+[![Live Site](https://img.shields.io/badge/LIVE_SITE-1D4ED8?style=flat-square&logo=vercel&logoColor=white)](https://devmahida-portfolio.vercel.app/)
+
+---
+
+## 05. GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DevMahida&amp;show_icons=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=38BDF8&amp;hide_border=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevMahida&amp;layout=compact&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;hide_border=true" alt="Top languages" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=DevMahida&amp;background=0D1117&amp;border=0D1117&amp;ring=58A6FF&amp;fire=38BDF8&amp;currStreakNum=FFFFFF&amp;currStreakLabel=58A6FF&amp;sideNums=C9D1D9&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;hide_border=true" alt="Contribution streak" />
+
+</div>
+
+### Contribution Activity (Last 31 Days)
+
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DevMahida&bg_color=0D1117&color=58A6FF&line=2563EB&point=38BDF8&area=true&hide_border=true)](https://github.com/DevMahida)
+
+### Contribution Calendar (Last 12 Months)
+
+[![Contribution Calendar](https://ghchart.rshah.org/58A6FF/DevMahida)](https://github.com/DevMahida#contribution-activity)
+
+[View interactive contribution history on GitHub](https://github.com/DevMahida#contribution-activity)
+
+<div align="center">
+
+**Thanks for visiting my profile!**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:172554,100:1D4ED8&amp;height=100&amp;section=footer" alt="" />
+
+</div>
