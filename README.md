@@ -99,9 +99,9 @@ My responsive portfolio, showcasing my development projects, skills and backgrou
 
 ### Contribution Calendar (Last 12 Months)
 
-[![Contribution Calendar](https://ghchart.rshah.org/58A6FF/DevMahida)](https://github.com/DevMahida#contribution-activity)
+[![Contribution Calendar](https://ghchart.rshah.org/58A6FF/DevMahida)](https://github.com/DevMahida#js-contribution-activity-description)
 
-[View interactive contribution history on GitHub](https://github.com/DevMahida#contribution-activity)
+[View interactive contribution history on GitHub](https://github.com/DevMahida#js-contribution-activity-description)
 
 <div align="center">
 
