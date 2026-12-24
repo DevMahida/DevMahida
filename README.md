@@ -1,112 +1,61 @@
-<!-- HERO SECTION -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:172554,100:1D4ED8&amp;height=220&amp;section=header&amp;text=Dev%20Mahida&amp;fontSize=58&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=fadeIn&amp;desc=Frontend%20Developer%20%7C%20Computer%20Engineer&amp;descAlignY=59&amp;descSize=18" alt="Dev Mahida" />
+<img src="./assets/hero.svg" alt="Dev Mahida — Frontend Developer | Final-year Computer Engineering student | Open to on-site developer opportunities" width="100%">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+with+React.js;Creating+responsive+web+experiences;Learning+backend+development)](https://git.io/typing-svg)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF)](https://devmahida-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/dev-mahida/)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:devmahidara05@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF)](https://devmahida-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/dev-mahida/)
-[![Email](https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:devmahidara05@gmail.com)
-[![HackerRank](https://img.shields.io/badge/HACKERRANK-0D1117?style=for-the-badge&logo=hackerrank&logoColor=58A6FF)](https://www.hackerrank.com/profile/devmahida340)
+[About](#01--about-me) · [Toolkit](#02--developer-toolkit) · [Experience](#03--experience) · [Projects](#04--selected-projects) · [Activity](#05--github-activity)
 
 </div>
 
----
+## 01 / About me
 
-## 01. About Me
+I'm **Dev Mahida**, a final-year B.E. Computer Engineering student at C. K. Pithawala College of Engineering and Technology (GTU), Surat. I build responsive web interfaces with React, JavaScript and Redux, and I'm currently developing my backend skills with Node.js, Express.js and MongoDB.
 
-<img align="right" width="130" src="https://github.com/DevMahida.png" alt="Dev Mahida" />
+- **Focus:** React applications, UI development, REST API integration and state management.
+- **Learning:** REST API design, Express.js and MongoDB with Mongoose.
+- **Available for:** On-site frontend internships and entry-level developer roles.
 
-I'm a final-year Computer Engineering student and frontend developer based in Surat, India. I enjoy turning ideas into responsive, functional web applications.
+## 02 / Developer toolkit
 
-- **Education:** B.E. Computer Engineering, CKPCET (GTU)
-- **Focus:** React.js, responsive UI, Redux and REST APIs
-- **Currently learning:** Node.js, Express.js and MongoDB
-- **Open to:** On-site frontend internships and entry-level roles
-- **Outside coding:** Chess ♟️
+<img src="./assets/skills.svg" alt="Frontend: HTML5, CSS3, JavaScript, React, Next.js, Redux, Tailwind, Bootstrap, Material UI. Backend learning: Node.js, Express, MongoDB, Mongoose and REST APIs. Core and tools: C, C++, Git, GitHub, Postman and Vite." width="100%">
 
-<br clear="both"/>
-
-## 02. Experience
+## 03 / Experience
 
 **Frontend Developer Intern · Synthron AI Technologies**  
-`June 2026 – September 2026` · Surat, India
+`June 2026 – September 2026` · Surat, India · On-site
 
-- Developed user-facing UI for a desktop browser built using Electron and Next.js.
-- Designed 3 levels and 4 traps for an Unreal Engine game during the final two weeks.
+- Developed user-facing interfaces for a desktop browser built with **Electron and Next.js**.
+- During the final two weeks, designed three levels and four traps for an Unreal Engine game.
 
-## 03. Tech Stack
+## 04 / Selected projects
 
-<div align="center">
+<img src="./assets/projects.svg" alt="Four featured projects: PeerInSync student-alumni network, Clinova clinic appointments, Book CRUD API backend learning, and personal portfolio" width="100%">
 
-| Frontend Development | State & UI |
-| :---: | :---: |
-| ![Frontend](https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=dark) | ![UI](https://skillicons.dev/icons?i=redux,bootstrap,tailwind,materialui&theme=dark) |
-| HTML · CSS · JavaScript · React · Next.js | Redux · Bootstrap · Tailwind · Material UI |
+| Project | What I built / contributed | Stack |
+| :--- | :--- | :--- |
+| **[PeerInSync](https://github.com/DevMahida/PeerInSync-Frontend)** | Student-alumni networking interface with responsive pages, event flows and client-side routing (team project). | React · Material UI · React Router |
+| **[Clinova](https://github.com/DevMahida/React-Projects/tree/main/Clinova)** | Patient and doctor dashboards, appointment booking, slot management and API-driven state. Uses a mock API, not a production backend. | React · Redux Toolkit · Axios · JSON Server |
+| **[Book CRUD API](https://github.com/DevMahida/Book-CRUD-API-Creation)** | Learning project for creating, retrieving, replacing, partially updating and deleting book records. | Node.js · Express · MongoDB · Mongoose |
+| **[Portfolio](https://github.com/DevMahida/Portfolio)** | Responsive personal website showcasing projects and technical skills. [Live website ↗](https://devmahida-portfolio.vercel.app/) | HTML · CSS · Bootstrap · JavaScript |
 
-| Currently Learning | Languages & Tools |
-| :---: | :---: |
-| ![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark) | ![Tools](https://skillicons.dev/icons?i=c,cpp,git,github,postman,vscode&theme=dark) |
-| Node.js · Express.js · MongoDB | C · C++ · Git · GitHub · Postman · VS Code |
+[Explore all repositories ↗](https://github.com/DevMahida?tab=repositories)
 
-</div>
+## 05 / GitHub activity
 
-**Additional concepts:** REST API integration · OOP · Responsive design · Client-side routing
+[<img src="./assets/activity.svg" alt="Rolling 365-day GitHub contribution heatmap, total contributions, active days, longest streak and public repository count" width="100%">](https://github.com/DevMahida#js-contribution-activity)
 
----
+[<img src="./assets/monthly.svg" alt="Daily contributions for the last 31 days" width="100%">](https://github.com/DevMahida#js-contribution-activity)
 
-## 04. Featured Projects
+<img src="./assets/languages.svg" alt="Primary language counts across non-fork public repositories" width="100%">
 
-### 🔗 PeerInSync
-Student-alumni networking platform for connecting, collaborating and participating in events.
-
-`React.js` `Material UI` `React Router`
-
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-1D4ED8?style=flat-square&logo=github&logoColor=white)](https://github.com/DevMahida/PeerInSync-Frontend)
-
-### 🩺 Clinova
-Clinic appointment management system with patient and doctor dashboards, appointment booking and slot management.
-
-`React.js` `Redux Toolkit` `Axios` `JSON Server (mock API)`
-
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-1D4ED8?style=flat-square&logo=github&logoColor=white)](https://github.com/DevMahida/React-Projects/tree/main/Clinova)
-
-### 💻 Personal Portfolio
-My responsive portfolio, showcasing my development projects, skills and background.
-
-`HTML` `CSS` `Bootstrap` `JavaScript`
-
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-1D4ED8?style=flat-square&logo=github&logoColor=white)](https://github.com/DevMahida/Portfolio)
-[![Live Site](https://img.shields.io/badge/LIVE_SITE-1D4ED8?style=flat-square&logo=vercel&logoColor=white)](https://devmahida-portfolio.vercel.app/)
+<sub>Activity reflects GitHub's visible contributions, including activity other than commits. The illustrated calendar is a snapshot; click it to explore days, commits and repositories in the native GitHub activity view.</sub>
 
 ---
 
-## 05. GitHub Analytics
-
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DevMahida&amp;show_icons=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=38BDF8&amp;hide_border=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevMahida&amp;layout=compact&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;hide_border=true" alt="Top languages" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=DevMahida&amp;background=0D1117&amp;border=0D1117&amp;ring=58A6FF&amp;fire=38BDF8&amp;currStreakNum=FFFFFF&amp;currStreakLabel=58A6FF&amp;sideNums=C9D1D9&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;hide_border=true" alt="Contribution streak" />
-
-</div>
-
-### Contribution Activity (Last 31 Days)
-
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DevMahida&bg_color=0D1117&color=58A6FF&line=2563EB&point=38BDF8&area=true&hide_border=true)](https://github.com/DevMahida)
-
-### Contribution Calendar (Last 12 Months)
-
-[![Contribution Calendar](https://ghchart.rshah.org/58A6FF/DevMahida)](https://github.com/DevMahida#js-contribution-activity-description)
-
-[View interactive contribution history on GitHub](https://github.com/DevMahida#js-contribution-activity-description)
-
-<div align="center">
-
-**Thanks for visiting my profile!**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:172554,100:1D4ED8&amp;height=100&amp;section=footer" alt="" />
-
+<sub>BUILD • LEARN • ITERATE</sub><br>
+<a href="https://www.linkedin.com/in/dev-mahida/">Let's connect.</a>
 </div>
