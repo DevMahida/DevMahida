@@ -1,10 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="438" viewBox="0 0 900 438" role="img" aria-labelledby="title desc">
 <title id="title">Developer toolkit</title><desc id="desc">Frontend, backend learning, core programming and developer tools.</desc>
 <style>
-.light {animation: illuminate .9s ease-out both;}
-.rise {animation: reveal .65s ease-out both;}
-@keyframes illuminate {0% {opacity:.10;} 55% {opacity:.74;} 100% {opacity:1;}}
-@keyframes reveal {from {opacity:.15;} to {opacity:1;}}
+.light {animation: illuminate 7.5s ease-in-out infinite both;}
+.rise {animation: reveal 7.5s ease-in-out infinite both;}
+@keyframes illuminate {
+  0%,100% {opacity:.24;}
+  17%,59% {opacity:1;}
+  83% {opacity:.24;}
+}
+@keyframes reveal {
+  0%,100% {opacity:.45;}
+  20%,72% {opacity:1;}
+  92% {opacity:.45;}
+}
 @media (prefers-reduced-motion: reduce) {.light,.rise {animation:none;opacity:1;}}
 </style>
 <rect x="1" y="1" width="898" height="436" rx="16" fill="#0d1117" stroke="#26374b" />

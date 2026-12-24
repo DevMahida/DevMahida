@@ -34,6 +34,18 @@ def fetch(url):
     with urlopen(req, timeout=35) as response:
         return response.read()
 
+def fetch_repos(user):
+    repos = []
+    page = 1
+    while True:
+        batch = json.loads(fetch(f"https://api.github.com/users/{user}/repos?per_page=100&page={page}"))
+        if not isinstance(batch, list):
+            raise ValueError("Unexpected public repository listing response")
+        repos.extend(batch)
+        if len(batch) < 100:
+            return repos
+        page += 1
+
 class CalendarParser(HTMLParser):
     def __init__(self):
         super().__init__(); self.cells={}; self.tips={}; self.current=None; self.parts=[]
@@ -79,10 +91,18 @@ def frame(height,title,description,parts):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-labelledby="title desc">
 <title id="title">{escape(title)}</title><desc id="desc">{escape(description)}</desc>
 <style>
-.light {{animation: illuminate .9s ease-out both;}}
-.rise {{animation: reveal .65s ease-out both;}}
-@keyframes illuminate {{0% {{opacity:.10;}} 55% {{opacity:.74;}} 100% {{opacity:1;}}}}
-@keyframes reveal {{from {{opacity:.15;}} to {{opacity:1;}}}}
+.light {{animation: illuminate 7.5s ease-in-out infinite both;}}
+.rise {{animation: reveal 7.5s ease-in-out infinite both;}}
+@keyframes illuminate {{
+  0%,100% {{opacity:.24;}}
+  17%,59% {{opacity:1;}}
+  83% {{opacity:.24;}}
+}}
+@keyframes reveal {{
+  0%,100% {{opacity:.45;}}
+  20%,72% {{opacity:1;}}
+  92% {{opacity:.45;}}
+}}
 @media (prefers-reduced-motion: reduce) {{.light,.rise {{animation:none;opacity:1;}}}}
 </style>
 {box(1,1,W-2,height-2,BG,BORDER,16)}
@@ -102,8 +122,8 @@ def pixel_text(s,x,y,cell):
                     i+=1
         x+=6*cell
     return parts
-def hero(profile,avatar):
-    a=[t(28,34,"DEV / PORTFOLIO",13,CYAN,700),t(872,34,"GITHUB  /  2027",12,MUTED,400,"end")]
+def hero(profile, avatar, year):
+    a=[t(28,34,"DEV / PORTFOLIO",13,CYAN,700),t(872,34,f"GITHUB  /  {year}",12,MUTED,400,"end")]
     # Use contribution-cell geometry for the name, not a raster text image.
     a+=pixel_text("DEV MAHIDA",29,70,10)
     a+=[t(29,172,"FRONTEND DEVELOPER",23,TEXT,700),t(29,201,"React.js  ·  JavaScript  ·  Responsive UI",16,MUTED),t(29,228,"Final-year B.E. Computer Engineering  /  Surat, IN",13,MUTED),
@@ -134,7 +154,7 @@ def skills():
     for label,items in SKILLS:
         a.append(t(29,y+12,label,12,CYAN,700))
         for i,(name,mark,color) in enumerate(items):
-            col=i%9; x=29+col*94; cy=y+26
+            col=i%9; row=i//9; x=29+col*94; cy=y+26+row*74
             a.append(box(x,cy,88,68,PANEL,BORDER,8,extra=f'class="rise" style="animation-delay:{i*.07:.2f}s"'))
             a.append(box(x+25,cy+7,38,31,"#16283b","none",5))
             icon=paths.get(ICON_NAMES.get(name,""))
@@ -143,8 +163,9 @@ def skills():
             else:
                 a.append(t(x+44,cy+28,mark,13,color,700,"middle"))
             a.append(t(x+44,cy+53,name,10,TEXT,400,"middle"))
-        y+=107
-    return frame(438,"Developer toolkit","Frontend, backend learning, core programming and developer tools.",a)
+        rows=max(1,math.ceil(len(items)/9))
+        y+=33+rows*74
+    return frame(y+9,"Developer toolkit","Frontend, backend learning, core programming and developer tools.",a)
 
 def project_cards():
     a=header("04 / SELECTED WORK","Projects in focus","Practical UI work, state management and backend learning")
@@ -197,7 +218,7 @@ def monthly(days):
         a.append(t(40,yy+4,str(val),10,MUTED,400,"end"))
     for i,(d,n,level) in enumerate(recent):
         x=bx+i*step; h=max(3,bh*n/gridmax)
-        a.append(f'<rect x="{x}" y="{by-h:.1f}" width="17" height="{h:.1f}" rx="3" fill="{BLUE if n else LEVELS[0]}" class="light" style="animation-delay:{i*.025:.2f}s"><title>{d.isoformat()}: {n} contributions</title></rect>')
+        a.append(f'<rect x="{x}" y="{by-h:.1f}" width="17" height="{h:.1f}" rx="3" fill="{BLUE if n else LEVELS[0]}" class="light" style="animation-delay:{i*.025:.2f}s"><title>{d.isoformat()}: {n} contribution{"s" if n!=1 else ""}</title></rect>')
         if i%5==0 or i==30:a.append(t(x+8,239,d.strftime("%d %b"),9,MUTED,400,"middle"))
     a+=[t(29,268,"Daily bars reflect the public GitHub contribution calendar, not only commits.",11,MUTED)]
     return frame(287,"Recent 31-day GitHub activity",f"{total} contributions from {recent[0][0]} through {recent[-1][0]}.",a)
@@ -206,28 +227,32 @@ def repo_stats(repos):
     counts=Counter(r["language"] for r in repos if not r.get("fork") and r.get("language"))
     a=header("07 / LANGUAGES","Repository languages","Primary language per non-fork public repository  ·  not code volume or proficiency")
     total=sum(counts.values())
+    if total==0:
+        a.append(t(29,125,"No primary repository languages found.",12,MUTED))
+        return frame(202,"Public repository primary languages","Counts are based on GitHub's repository language field.",a)
     colors={"JavaScript":"#f7df1e","HTML":"#f97316","Python":"#60a5fa","C++":"#a78bfa","C":"#94a3b8","CSS":"#38bdf8","TypeScript":"#3178c6"}
     x=29
     for i,(name,n) in enumerate(counts.most_common()):
         width=842*n/total
         a.append(f'<rect x="{x:.2f}" y="107" width="{width:.2f}" height="20" fill="{colors.get(name,BLUE)}" class="rise" style="animation-delay:{i*.1:.2f}s"/>');x+=width
         col=i%3;row=i//3;xx=29+col*281;yy=153+row*27
-        a += [square(xx,yy-10,11,colors.get(name,BLUE)),t(xx+19,yy,name,13,TEXT,700),t(xx+253,yy,f"{n} repos",12,MUTED,400,"end")]
+        a += [square(xx,yy-10,11,colors.get(name,BLUE)),t(xx+19,yy,name,13,TEXT,700),t(xx+253,yy,f"{n} repo{'s' if n!=1 else ''}",12,MUTED,400,"end")]
     return frame(max(202,171+27*math.ceil(len(counts)/3)),"Public repository primary languages","Counts are based on GitHub's repository language field.",a)
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--snapshot-dir",type=Path,help="Use previously downloaded public profile, avatar, calendar and repo data for repeatable rendering");args=p.parse_args()
-    urls={"profile.json":f"https://api.github.com/users/{USER}","repos.json":f"https://api.github.com/users/{USER}/repos?per_page=100","calendar.html":f"https://github.com/users/{USER}/contributions"}
+    urls={"profile.json":f"https://api.github.com/users/{USER}","calendar.html":f"https://github.com/users/{USER}/contributions"}
     raw={name:(args.snapshot_dir/name).read_bytes() if args.snapshot_dir else fetch(url) for name,url in urls.items()}
-    profile=json.loads(raw["profile.json"]);repos=json.loads(raw["repos.json"])
+    profile=json.loads(raw["profile.json"])
+    repos=json.loads((args.snapshot_dir/"repos.json").read_bytes()) if args.snapshot_dir else fetch_repos(USER)
     if profile["login"].lower()!=USER.lower() or not isinstance(repos,list):raise ValueError("Unexpected public profile response")
-    if len(repos)!=profile["public_repos"]:raise ValueError("Repository listing incomplete; add pagination before refreshing")
+    if len(repos)!=profile["public_repos"]:raise ValueError("Repository listing incomplete; unexpected repository count")
     days=parse_calendar(raw["calendar.html"])
     avatar=(args.snapshot_dir/"avatar.png").read_bytes() if args.snapshot_dir else fetch(profile["avatar_url"]+"&s=128")
-    outputs={"hero.svg":hero(profile,avatar),"skills.svg":skills(),"projects.svg":project_cards(),"activity.svg":analytics(profile,days),"monthly.svg":monthly(days),"languages.svg":repo_stats(repos)}
+    outputs={"hero.svg":hero(profile,avatar,days[-1][0].year),"skills.svg":skills(),"projects.svg":project_cards(),"activity.svg":analytics(profile,days),"monthly.svg":monthly(days),"languages.svg":repo_stats(repos)}
     OUT.mkdir(exist_ok=True)
     # All SVGs have been constructed successfully before replacing existing assets.
     for name,content in outputs.items():
-        (OUT/name).write_text(content,encoding="utf-8")
+        (OUT/name).write_text(content,encoding="utf-8",newline="\n")
     print("Generated",len(outputs),"SVGs. Calendar:",days[0][0],days[-1][0],"metrics:",metrics(days))
 if __name__=="__main__":main()
