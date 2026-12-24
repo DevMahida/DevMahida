@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="287" viewBox="0 0 900 287" role="img" aria-labelledby="title desc">
 <title id="title">Recent 31-day GitHub activity</title><desc id="desc">13 contributions from 2026-11-24 through 2026-12-24.</desc>
 <style>
-.light {animation: illuminate 7.5s ease-in-out infinite both;}
-.rise {animation: reveal 7.5s ease-in-out infinite both;}
+.light {animation: illuminate 4s ease-in-out infinite both;}
+.rise {animation: reveal 4s ease-in-out infinite both;}
 @keyframes illuminate {
   0%,100% {opacity:.24;}
   17%,59% {opacity:1;}

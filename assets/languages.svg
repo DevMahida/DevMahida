@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="225" viewBox="0 0 900 225" role="img" aria-labelledby="title desc">
 <title id="title">Public repository primary languages</title><desc id="desc">Counts are based on GitHub&#x27;s repository language field.</desc>
 <style>
-.light {animation: illuminate 7.5s ease-in-out infinite both;}
-.rise {animation: reveal 7.5s ease-in-out infinite both;}
+.light {animation: illuminate 4s ease-in-out infinite both;}
+.rise {animation: reveal 4s ease-in-out infinite both;}
 @keyframes illuminate {
   0%,100% {opacity:.24;}
   17%,59% {opacity:1;}

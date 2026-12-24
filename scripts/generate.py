@@ -91,8 +91,8 @@ def frame(height,title,description,parts):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-labelledby="title desc">
 <title id="title">{escape(title)}</title><desc id="desc">{escape(description)}</desc>
 <style>
-.light {{animation: illuminate 7.5s ease-in-out infinite both;}}
-.rise {{animation: reveal 7.5s ease-in-out infinite both;}}
+.light {{animation: illuminate 4s ease-in-out infinite both;}}
+.rise {{animation: reveal 4s ease-in-out infinite both;}}
 @keyframes illuminate {{
   0%,100% {{opacity:.24;}}
   17%,59% {{opacity:1;}}
