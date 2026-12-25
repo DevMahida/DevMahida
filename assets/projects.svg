@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="361" viewBox="0 0 900 361" role="img" aria-labelledby="title desc">
 <title id="title">Selected projects</title><desc id="desc">PeerInSync, Clinova, Book CRUD API and personal portfolio.</desc>
 <style>
-.light {animation: illuminate 4s ease-in-out infinite both;}
+.light {animation: illuminate 2s ease-in-out infinite both;}
 .rise {animation: reveal 4s ease-in-out infinite both;}
 @keyframes illuminate {
   0%,100% {opacity:.24;}
